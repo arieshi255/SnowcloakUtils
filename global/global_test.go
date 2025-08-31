@@ -1,4 +1,4 @@
-package SnowcloakUtils
+package global
 
 import (
 	"fmt"
